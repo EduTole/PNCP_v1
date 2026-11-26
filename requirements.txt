@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas>=2.0
+numpy
+openpyxl
+xlsxwriter
+python-docx
+plotly>=5.20
